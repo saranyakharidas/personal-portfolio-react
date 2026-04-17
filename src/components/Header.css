@@ -1,0 +1,151 @@
+/* Header */
+#header {
+  background: #fff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  z-index: 997;
+  padding: 15px 0;
+}
+
+#header .logo {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #34b7a7;
+}
+
+#header .logo a {
+  color: #34b7a7;
+  text-decoration: none;
+}
+
+#header .logo a:hover {
+  color: #51cdbe;
+}
+
+/* Navbar */
+.navbar {
+  padding: 0;
+  margin: 0;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  gap: 0;
+}
+
+.navbar ul li {
+  position: relative;
+}
+
+.navbar ul li a {
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #34b7a7;
+  border-bottom-color: #34b7a7;
+}
+
+.navbar ul li a.active {
+  color: #34b7a7;
+  border-bottom-color: #34b7a7;
+}
+
+/* Mobile Nav Toggle */
+.mobile-nav-toggle {
+  display: none;
+  font-size: 24px;
+  color: #34b7a7;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.mobile-nav-toggle:hover {
+  color: #51cdbe;
+}
+
+/* Header Social Links */
+.header-social-links {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.header-social-links a {
+  color: #333;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.header-social-links a:hover {
+  color: #34b7a7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #header {
+    padding: 10px 0;
+  }
+
+  .mobile-nav-toggle {
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar {
+    position: fixed;
+    top: 70px;
+    left: -100%;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    transition: left 0.3s ease;
+    z-index: 996;
+  }
+
+  .navbar.navbar-mobile {
+    left: 0;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .navbar ul li {
+    width: 100%;
+  }
+
+  .navbar ul li a {
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    border-left: 3px solid transparent;
+  }
+
+  .navbar ul li a:hover,
+  .navbar ul li a.active {
+    border-bottom: 1px solid #f0f0f0;
+    border-left-color: #34b7a7;
+    background: #f9f9f9;
+  }
+
+  .header-social-links {
+    gap: 10px;
+  }
+
+  .header-social-links a {
+    font-size: 16px;
+  }
+}
